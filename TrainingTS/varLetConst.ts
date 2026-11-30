@@ -6,7 +6,6 @@
 //let reassignment but redeclare is not allowed bcoz its blockedScoped
 //const reassignment and redeclare is not allowed bcoz it blockedScoped
 
-
-var a = 10
-var a = 20
 console.log(a)
+var a = 10
+

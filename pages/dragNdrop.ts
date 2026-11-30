@@ -1,7 +1,9 @@
 import{Page}from '@playwright/test'
 
 export class dragNdrop{
-    constructor(private page:Page){}
+    constructor(private page:Page){
+        
+    }
 
     async dragTodrop()
     {
