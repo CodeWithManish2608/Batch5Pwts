@@ -1,17 +1,18 @@
 //What is callback function in TypeScript?
 //suppose there is function A and function B, now if function B uses function A as an argument and calls it inside its body, then function A is called a callback function.
 
-function A(name: string)
+//A
+function informMe(name: string)
 {
-    console.log("Welcome to TS/JS " +name)
-
+    console.log(name + "Your order has been placed")
 }
-
-function B(x: () => void)
+//B
+function OrderFood(callback:(name: string)=> void)
 {
-    console.log("No item there " )
-
-    x()
+    console.log("Ordering food")
+    callback('Ross')
 }
+OrderFood(informMe)
 
-B(()=> A('John'))
+
+
