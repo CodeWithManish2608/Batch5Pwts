@@ -17,27 +17,25 @@ const c = numbers[2]
 
 console.log(a, b, c)*/
 
-/* with destructuring
+// with destructuring
 const numbers = [10,20,30]
 
 const[a, b, c] =numbers;
 
 console.log(a)
-*/
+
 
 const student = {
-    name: 'manish',
+    Pname: 'manish',
     age: 30,
     city: "Pune"
 }
 
-const Name1 = student.name;
-const age1 = student.age;
-const city1 = student.city;
+const {Pname, age, city} = student
 
-console.log(Name1)
-console.log(age1)
-console.log(city1)
+console.log(Pname)
+console.log(age)
+console.log(city)
 
 
 
