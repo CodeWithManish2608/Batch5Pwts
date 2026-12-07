@@ -1,4 +1,5 @@
 import{Page, expect}from '@playwright/test'
+import{faker}from '@faker-js/faker'
 
 export class textInputs{
     constructor(private page : Page){}
@@ -14,12 +15,28 @@ export class textInputs{
 
     async formfilling()
     {
-        await this.page.getByTestId('first-name').fill('Ross')
-        await this.page.getByPlaceholder('Enter your last name').fill('XYZ')
-        await this.page.getByTestId('email').fill('abc@test.com')
-        await this.page.locator('#password').fill('Asdf@123')
-        await this.page.getByRole('textbox', { name: 'Feedback' }).fill('Hello World') 
-        await this.page.getByTestId('submit-btn').first().click()
+        const firstName = this.page.getByTestId('first-name')
+        const lastName =  this.page.getByPlaceholder('Enter your last name')
+        const emailAddress = this.page.getByTestId('email')
+        const Password = this.page.locator('#password')
+        const Feedback = this.page.getByRole('textbox', { name: 'Feedback' })
+        const SubmitButton =  this.page.getByTestId('submit-btn').first()
+
+        const TestfirstName = faker.person.firstName()
+        const TestLastName = faker.person.lastName()
+        const TestEmail = faker.internet.email()
+        const TestPassword = faker.internet.password()
+        const TestFeedback = faker.airline.flightNumber()
+
+
+        await firstName.fill(TestfirstName)
+        await lastName.fill(TestLastName)
+        await emailAddress.fill(TestEmail)
+        await Password.fill(TestPassword)
+        await Feedback.fill(TestFeedback)
+        await SubmitButton.click()
+
+
     }
 
   

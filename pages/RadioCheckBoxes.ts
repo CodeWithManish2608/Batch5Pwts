@@ -7,10 +7,10 @@ export class RadioCheckBox{
 
     async radio()
     {
-        const male = this.page.getByTestId('gender-male')
-
-        const female = this.page.locator('#gender-female')
-        const others = this.page.getByLabel('Other')
+        const page = this.page
+        const male = page.getByTestId('gender-male')
+        const female = page.locator('#gender-female')
+        const others = page.getByLabel('Other')
   
 
         await male.check()

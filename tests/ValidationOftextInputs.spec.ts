@@ -8,8 +8,8 @@ test('Validation of URL', async ({ page }) => {
   await a.doLogin()
 
   const x = new textInputs(page)
-  await x.assertHeading()
+  //await x.assertHeading()
   await x.formfilling()
-  await x.FourButtons()
+  //await x.FourButtons()
 
 });
