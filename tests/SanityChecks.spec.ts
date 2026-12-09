@@ -1,25 +1,22 @@
-import{test}from '@playwright/test'
+import{test}from '../fixtures/auth'
 import{RadioCheckBox}from '../pages/RadioCheckBoxes'
-import{login}from '../pages/Login'
 import {textInputs}from '../pages/TextInputs'
 
 
 
 test.describe('Sanity Checks on two tests', () => {
-    test('Form filling with Test Data', async ({page})=>{
-        const a = new login(page)
-        await a.doLogin()
-        const form =new textInputs(page)
+    test('Form filling with Test Data', async ({auth})=>{
+
+        const form =new textInputs(auth)
         await form.assertHeading()
         await form.formfilling()
         await form.FourButtons()
     })
 
-    test('radio And CheckBoxes', async({page})=>{
+    test('radio And CheckBoxes', async({auth})=>{
 
-        const a = new login(page)
-        await a.doLogin()
-        const x = new RadioCheckBox(page)
+ 
+        const x = new RadioCheckBox(auth)
         await x.radio()
         await x.CheckBox()
     })

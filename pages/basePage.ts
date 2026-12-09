@@ -1,13 +1,13 @@
-import{Page}from '@playwright/test'
+// import{Page}from '@playwright/test'
 
-export class basePage{
-   constructor(public page: Page){}
+// export class basePage{
+//    constructor(public page: Page){}
 
 
-    async BaseURL()
-    {
-        const url = "https://automationpracticehubapp.netlify.app/"
-        await this.page.goto(url);
-    }
+//     async BaseURL()
+//     {
+//         const url = "https://automationpracticehubapp.netlify.app/"
+//         await this.page.goto(url);
+//     }
 
-}
+// }

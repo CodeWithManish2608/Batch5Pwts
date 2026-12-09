@@ -1,14 +1,10 @@
-import{test}from '@playwright/test'
-import{login}from '../pages/Login'
+import{test}from '../fixtures/auth'
 import{dragNdrop}from '../pages/dragNdrop'
 
-test('validation of drag to drop', async ({page})=>{
+test('validation of drag to drop', async ({auth})=>{
     
-    const x = new login(page)
-    await x.BaseURL()
-    await x.doLogin()
 
-    const d = new dragNdrop(page)
+    const d = new dragNdrop(auth)
     await d.dragTodrop()
 
 })
