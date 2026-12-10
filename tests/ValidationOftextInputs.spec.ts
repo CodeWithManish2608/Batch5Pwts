@@ -1,13 +1,12 @@
-import { test } from '@playwright/test';
+import { test } from '../fixtures/auth';
 import {textInputs}from '../pages/TextInputs'
-import {login}from '../pages/Login'
 
-test('Validation of URL', async ({ page }) => {
 
-  const a = new login(page)
-  await a.doLogin()
+test('Validation of URL', async ({ auth }) => {
 
-  const x = new textInputs(page)
+
+
+  const x = new textInputs(auth)
   //await x.assertHeading()
   await x.formfilling()
   //await x.FourButtons()

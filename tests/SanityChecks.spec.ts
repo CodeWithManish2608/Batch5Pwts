@@ -15,7 +15,6 @@ test.describe('Sanity Checks on two tests', () => {
 
     test('radio And CheckBoxes', async({auth})=>{
 
- 
         const x = new RadioCheckBox(auth)
         await x.radio()
         await x.CheckBox()
