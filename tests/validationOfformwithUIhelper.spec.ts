@@ -20,7 +20,7 @@ test('Validation of form and use UI helper', async ({ auth }) => {
         await help.write(Feedback, "I am good")
 
         await help.click(SubmitButton)
-
+        await help.TakeScreenshot('Form Submitted')
 
 });
 

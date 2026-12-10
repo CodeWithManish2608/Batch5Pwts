@@ -6,7 +6,7 @@ export class helper{
     async write(x:Locator, value: string)
     {
         await x.fill(value)
-        console.log(value + " is filled in input field " + x)
+        console.log(value + " is filled in input field " )
     }
 
     async click(x: Locator)
@@ -15,4 +15,12 @@ export class helper{
             await x.click()
             console.log('Clicked')
         }
+
+    async TakeScreenshot(name: string)
+    {
+        await this.page.screenshot({
+            path: `screenshots/${name}.png`,
+           fullPage: false
+        })
+    }
 }
