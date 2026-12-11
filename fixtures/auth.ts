@@ -8,9 +8,9 @@ export const test = base.extend<Myfixture>({
 
     auth: async ({page}, use) =>{
 
-        await page.goto('https://automationpracticehubapp.netlify.app/')
-        await page.getByTestId('login-username').fill('Admin')
-        await page.locator("//input[@id='login-password']").fill('Hello@123')
+        await page.goto('')
+        await page.getByTestId('login-username').fill('')
+        await page.locator("//input[@id='login-password']").fill('')
         await page.getByText('Sign In', {exact: true}).click()
 
         await use(page)

@@ -1,0 +1,23 @@
+[
+  {
+    "firstName": "Aarav",
+    "lastName": "Sharma",
+    "email": "aarav.sharma@example.com",
+    "password": "Hello@123",
+    "feedback": "The interface is very clean and easy to navigate."
+  },
+  {
+    "firstName": "Priya",
+    "lastName": "Patel",
+    "email": "priya.patel@example.com",
+    "password": "Hey@12345",
+    "feedback": "Submission worked smoothly on the first try."
+  },
+  {
+    "firstName": "Rohan",
+    "lastName": "Desai",
+    "email": "rohan.desai@example.com",
+    "password": "Greet@12345",
+    "feedback": "Would love to see a dark mode option added in the future."
+  }
+]
