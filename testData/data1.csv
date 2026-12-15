@@ -1,0 +1,5 @@
+firstName,lastName,email,password,feedback
+Sumit,Sharma,aarav.sharma@example.com,Hello@123,"The interface is very clean and easy to navigate."
+Mayur,Patel,priya.patel@example.com,StrongPass!99,"Fast checkout, great service, and helpful support."
+Manish,Verma,invalid-email-format,weak,"Short feedback."
+Ananya,Nair,ananya.nair@example.com,Pass#2026,""
