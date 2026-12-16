@@ -7,6 +7,7 @@ export class dragNdrop{
 
     async dragTodrop()
     {
+        
         await this.page.getByTestId('nav-advanced-elements').click()
         const source = this.page.getByTestId('drag-source') 
         const target = this.page.getByLabel('Drop target area')

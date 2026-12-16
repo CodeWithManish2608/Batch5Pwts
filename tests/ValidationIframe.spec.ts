@@ -1,14 +1,9 @@
-import{test}from '@playwright/test'
-import{login}from '../pages/Login'
+import{testcase}from '../fixtures/auth'
 import{iframe}from '../pages/iframe'
 
-test('verify the iframe content', async ({page})=>{
+testcase('verify the iframe content', async ({auth})=>{
 
-
-    const auth = new login(page)
-    await auth.doLogin()
-
-    const  frames = new iframe(page)
+    const  frames = new iframe(auth)
     await frames.OuterIframe()
     await frames.NestedIframe()
 

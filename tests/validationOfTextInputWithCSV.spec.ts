@@ -6,7 +6,7 @@ const csvData = readCSV(
     path.join(__dirname,'../testData/data1.csv')
 )
 
-testcase('validation of CSV data', async ({auth})=>{
+testcase('Validation of CSV data and generate Allure report', async ({auth})=>{
     testcase.setTimeout(60000)
     for(const userData of csvData )
         {

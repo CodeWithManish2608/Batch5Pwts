@@ -1,0 +1,5 @@
+before all 1st
+before each every test
+tes case one is executed and passed
+after each every test
+at last

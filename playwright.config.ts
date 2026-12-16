@@ -14,7 +14,10 @@ export default defineConfig({
   /* Opt out of parallel tests on CI. */
   workers: 1,
   /* Reporter to use. See https://playwright.dev/docs/test-reporters */
-  reporter: 'html',
+  reporter: [
+    ['html'],
+  ['allure-playwright']
+],
   /* Shared settings for all the projects below. See https://playwright.dev/docs/api/class-testoptions. */
   use: {
     /* Base URL to use in actions like `await page.goto('')`. */
@@ -25,7 +28,9 @@ export default defineConfig({
     launchOptions:{
       slowMo: 1000
     },
-    headless: false
+    headless: false,
+    screenshot: 'on',
+    video: 'on'
   },
 
   /* Configure projects for major browsers */

@@ -4,6 +4,9 @@ type Myfixture = {
     auth: any;
 }
 
+//pw = test and page. use this import {test}from '@playwright/test'
+//custom = testcase and auth use this import{testcase}from '../fixtures/auth'
+
 export const testcase = base.extend<Myfixture>({
 
     auth: async ({page}, use) =>{
