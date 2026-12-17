@@ -1,4 +1,5 @@
-import {test}from '@playwright/test'
+import {test}from '@playwright/test'  //inbuilt
+import{testcase}from '../fixtures/auth' //custom
 //Hooks
 
 //beforeAll -> 1st
@@ -6,23 +7,23 @@ import {test}from '@playwright/test'
 //afterEach -> after every test
 //afterAll -> last
 
-test.beforeAll(()=>{
+testcase.beforeAll(()=>{
     console.log('1st')
 })
-test.beforeEach(()=>{
+testcase.beforeEach(()=>{
     console.log('before each every test')
 })
-test.afterEach(()=>{
+testcase.afterEach(()=>{
     console.log('after each every test')
 })
-test.afterAll(()=>{
+testcase.afterAll(()=>{
     console.log('Last')
 })
 
 
-test('basic test', async({page})=>{
+testcase('basic test', async({auth})=>{
     console.log('TC001')
 })
-test('smoke test', async({page})=>{
+testcase('smoke test', async({auth})=>{
     console.log('TC002')
 })

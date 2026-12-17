@@ -1,9 +1,12 @@
-import { test } from '../fixtures/auth';
+import { testcase } from '../fixtures/auth';
 import {helper}from '../utils/uiHelper'
 
 
-test('Validation of form and use UI helper', async ({ auth }) => {
+testcase('Validation of form and use UI helper', async ({ auth }) => {
 
+
+
+        
         const help = new helper(auth)
 
         const firstName = auth.getByTestId('first-name')
