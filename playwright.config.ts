@@ -12,7 +12,7 @@ export default defineConfig({
   /* Retry on CI only */
   retries: 1,
   /* Opt out of parallel tests on CI. */
-  workers: 1,
+  workers: process.env.CI ? 1 : undefined,
   /* Reporter to use. See https://playwright.dev/docs/test-reporters */
   reporter: [
     ['html'],
@@ -28,9 +28,9 @@ export default defineConfig({
     launchOptions:{
       slowMo: 1000
     },
-    headless: false,
+    headless: !!process.env.CI,
     screenshot: 'on',
-    video: 'on'
+    video: 'on',
   },
 
   /* Configure projects for major browsers */
